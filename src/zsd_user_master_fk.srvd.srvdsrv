@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for User Master Data'
+define service ZSD_USER_MASTER_FK {
+  expose ZC_USER_MASTER_FK as USERMASTERFK;
+}
